@@ -21,6 +21,19 @@ Allows the user to select which input will be used as the primary Amiga input de
 
 - See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/_new#controller_1) 
 
+### controller_mouse
+
+If set, this will allow . If the value set is a joystick device, then the `mousemap` option will also be used
+
+- default value: `mouse`
+- syntax example:  `controller_mouse = joy1`
+
+### mouse_map
+
+Where a joystick device is used for mouse control (see [controller_mouse](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/_new#controller_mouse)) then the `mouse_map` option will specify if an analogue stick is to be mapped to mouse control.
+
+- default value: `both`
+- syntax example:  `mouse_map = left`
 
 ### key_for_quit
 
@@ -31,19 +44,32 @@ Select which keyboard key is to be used for quiting the Emulator
 
 ### key_for_menu
 
-Select which keyboard key is to be used for entering the Emulator menu
+Select which keyboard key os to be used for entering the Emulator menu
 
 - default value: `293` (F12)
 - syntax example:  `key_for_quit = 293`
 
 ### retroarch_quit
-default value: True
+
+Specify whether the RetroArch quit key combination (HotKey + Button) is to be enabled in Amiberry.
+
+- default value: True
+- syntax example:  `retroarch_quit = False`
 
 ## retroarch_menu
-default value: True
+
+Specify whether the RetroArch menu key combination (HotKey + Button) is to be enabled in Amiberry.
+
+- default value: True
+- syntax example:  `retroarch_menu = False`
 
 ## retroarch_reset
-default value: False 
+
+Specify whether the RetroArch reset key combination (HotKey + Button) is to be enabled in Amiberry.
+
+- default value: False
+- syntax example:  `retroarch_reset = True`
+
 
 ## Universal Amiberry Settings
 
