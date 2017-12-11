@@ -23,7 +23,7 @@ Allows the user to select which input will be used as the primary Amiga input de
 
 ### controller_mouse
 
-If set, this will allow . If the value set is a joystick device, then the `mousemap` option will also be used
+If set, this will allow the user to specify a device to be used as an Amiga mouse replacement. If the value set is a joystick device, then the `mousemap` option will also be used
 
 - default value: `mouse`
 - syntax example:  `controller_mouse = joy1`
@@ -71,19 +71,29 @@ Specify whether the RetroArch reset key combination (HotKey + Button) is to be e
 - syntax example:  `retroarch_reset = True`
 
 
+
 ## Universal Amiberry Settings
 
 ### joymouse_deadzone
-default value: 33
+
+- default value: 33
+- syntax example:  `joymouse_deadzone = 20`
 
 ### stereo_seperation
-default value: 7
+
+- default value: 33
+- syntax example:  `stereo_seperation = 3`
 
 ### gfx_correct_aspect
-default value: False
+
+- default value: False
+- syntax example:  `gfx_correct_aspect = True`
+
 
 ### gfx_framerate
-default value: False
+
+- default value: False
+- syntax example:  `gfx_framerate = True`
 
 
 ## UAE Config Maker Scan Settings
