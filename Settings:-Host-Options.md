@@ -11,15 +11,15 @@ Allows the user to select which input will be used as the primary Amiga input de
 
 ### controller_2
 
-- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/_new#controller_1) 
+- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/Settings:-Host-Options#controller_1) 
 
 ### controller_3
 
-- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/_new#controller_1) 
+- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/Settings:-Host-Options#controller_1) 
 
 ### controller_4
 
-- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/_new#controller_1) 
+- See [controller_1](https://github.com/HoraceAndTheSpider/UAEConfigMaker/wiki/Settings:-Host-Options#controller_1) 
 
 ### controller_mouse
 
